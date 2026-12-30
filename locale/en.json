@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill vault",
+    "description": "An extensible sub-skill collection for DeepSeek Harness. A 技能库 entry in the left sidebar opens a direct task dialog: pick a sub-skill, type a task and send; a new 技能库 chat is created and started automatically, with every deliverable saved into a designated output folder (each run gets a <skill>-<timestamp> subfolder under an output root you can set). Sub-skills live in the vault directory (default %DSH_HOME%\\skill-vault\\skills); drop a new <name>/SKILL.md or <name>.md there and it is discovered automatically without restarting or reinstalling. Also browsable under Plugins → Skill vault and invokable as /skill-name in chat. The plugin only reads local skill Markdown, watches the vault directory, and creates tasks for local chats; it never runs a skill by itself."
+  }
+}
