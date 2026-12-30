@@ -1,0 +1,57 @@
+{
+  "name": "dsh-skill-vault",
+  "version": "1.0.0",
+  "description": "技能库：可扩展的 DSH 子技能集合，提供左侧栏直接任务对话与产出文件夹管理。",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "skills",
+    "README.md",
+    "client.js"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "skill",
+    "skills",
+    "skill-library",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shiyuluoqi/dsh-skill-vault.git"
+  },
+  "homepage": "https://github.com/shiyuluoqi/dsh-skill-vault#readme",
+  "bugs": {
+    "url": "https://github.com/shiyuluoqi/dsh-skill-vault/issues"
+  }
+}
